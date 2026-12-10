@@ -4,7 +4,7 @@
 
 This folder is the org container for the **`machine198x` GitHub organisation**. It is not a Git repo; each child folder is an independent repo with its own remote. Commit inside the repo that owns the file.
 
-Machine198x holds per-machine facts that more than one family tool reads. It starts with one: how each CPU in a multi-CPU machine sees shared memory. On the Mega Drive, Z80 `$0000`–`$1FFF` is 68000 `$A00000`–`$A01FFF`. Asm198x reads that table to share symbols between CPUs, and Emu198x reads it to show the right symbols in the debugger. See the umbrella's project context (private; not part of this repository) and the binding decision, the umbrella's decision *Machine memory views get a neutral home: Machine198x* (private; not part of this repository).
+Machine198x holds per-machine facts that more than one family tool reads. It starts with one: how each CPU in a multi-CPU machine sees shared memory. On the Mega Drive, Z80 `$0000`–`$1FFF` is 68000 `$A00000`–`$A01FFF`. Asm198x reads that table to share symbols between CPUs, and Emu198x reads it to show the right symbols in the debugger. See the 198x family's shared project context (private; not part of this repository) and the binding decision, the 198x family's decision *Machine memory views get a neutral home: Machine198x* (private; not part of this repository).
 
 **Status:** building. The crate has memory timing for the TI-99/4A, the Intellivision and the Amiga 500, and is on crates.io. Memory views start after Asm198x records which CPU each section runs on ([asm198x#948](https://github.com/asm198x/asm198x/issues/948)).
 
