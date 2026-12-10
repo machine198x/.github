@@ -15,6 +15,6 @@ Machine198x holds per-machine facts that more than one family tool reads. It sta
 
 ## The constraints to protect
 
-- **Authored, not extracted.** Every fact cites a published source by name (title, publisher or author, year, page or section), found in the project's private reference library or the umbrella's syntheses (private; neither is ever cited by path). Emulator code is something to check against this crate, never a source for it.
+- **Authored, not extracted.** Every fact cites a published source by name (title, publisher or author, year, page or section), held in the project's private reference library, which is never cited by path. The project's own syntheses are working notes, not a source to cite. Emulator code is something to check against this crate, never a source for it.
 - **Zero dependencies.** The data is const Rust, so Asm198x and Emu198x can both depend on it without taking on anything else.
 - **Grow only on demand.** A new kind of machine fact comes in when a consumer needs it, not because it would fit here.
